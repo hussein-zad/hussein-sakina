@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+<meta charset="utf-8">
+<!-- This site is hosted on Netlify. Anyone can build and deploy a site
+     like this one for free: https://netlify.new/?utm_campaign=loops&utm_source=ai-legible&utm_medium=owned&utm_content=comment&utm_id=d278c69d-631f-4dc7-8b89-0ac4d8d7b75c
+     Netlify hosting facts for this site: static/SSR served via Netlify Edge. -->
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#0f3550">
+<title>سكينة | SAKINA</title>
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="img/icon-192.png">
+<link rel="apple-touch-icon" href="img/icon-192.png">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+
+<div id="splash">
+  <img src="img/logo.jpg" alt="مركز الكلمة">
+  <div class="t">سَكِينَة</div>
+  <div class="s">منصة الدعم النفسي والتعافي</div>
+  <div class="by">إعداد وإشراف: أ. حسين أيمن محمد<br>أخصائي نفسي إكلينيكي — مدير مركز الكلمة</div>
+</div>
+
+<header id="hdr">
+  <button class="hbtn" id="backBtn" style="display:none" aria-label="رجوع">‹</button>
+  <h1 id="ttl">سَكِينَة</h1>
+  <button class="hbtn" id="themeBtn" aria-label="الوضع الليلي">◐</button>
+</header>
+
+<main id="view"></main>
+
+<nav id="nav">
+  <button data-go="home"><span class="ic">⌂</span>الرئيسية</button>
+  <button data-go="program"><span class="ic">◎</span>البرنامج</button>
+  <button data-go="tracker"><span class="ic">▤</span>المتابعة</button>
+  <button data-go="library"><span class="ic">▭</span>المكتبة</button>
+  <button data-go="more"><span class="ic">☰</span>المزيد</button>
+</nav>
+
+<div id="reader">
+  <div class="rbar">
+    <button id="rdClose">✕</button>
+    <span class="sp" id="rdTitle">المكتبة</span>
+    <button id="rdToc">الفهرس</button>
+    <button id="rdBm">علامة</button>
+    <button id="rdSearch">بحث</button>
+  </div>
+  <div class="stage" id="rdStage"><div class="spin">جارٍ تحميل الكتاب…</div></div>
+  <div class="rfoot">
+    <button id="rdPrev">›</button>
+    <input type="range" id="rdSlider" min="1" max="1" value="1">
+    <span id="rdPage">1 / 1</span>
+    <button id="rdNext">‹</button>
+    <button id="rdZoom">+</button>
+  </div>
+  <div class="panel" id="rdPanel"></div>
+</div>
+
+<div id="lock">
+  <img src="img/logo.jpg" style="width:64px;height:64px;border-radius:14px;background:#fff;padding:4px">
+  <div style="font-size:17px">أدخل رمز القفل</div>
+  <div class="dots" id="lkDots"><i></i><i></i><i></i><i></i></div>
+  <div class="msg" id="lkMsg"></div>
+  <div class="keys" id="lkKeys">
+    <button>1</button><button>2</button><button>3</button>
+    <button>4</button><button>5</button><button>6</button>
+    <button>7</button><button>8</button><button>9</button>
+    <button data-k="del">⌫</button><button>0</button><button data-k="ok">✓</button>
+  </div>
+  <button class="lnk" id="lkForgot">نسيت الرمز؟</button>
+</div>
+
+<script>window.onerror=function(m,src,l,c){document.title="ERR|"+m+"|line "+l+"|"+src;};</script>
+<script src="vendor/pdf.worker.min.js"></script>
+<script src="vendor/pdf.min.js"></script>
+<script src="js/data-tracks.js"></script>
+<script src="js/data-program.js"></script>
+<script src="js/data-dbt.js"></script>
+<script src="js/data-more.js"></script>
+<script src="js/data-books.js"></script>
+<script src="js/app.js"></script>
+<script src="js/reader.js"></script>
+<script>
+if ('serviceWorker' in navigator && location.protocol === 'https:') {
+  window.addEventListener('load', function(){ navigator.serviceWorker.register('./sw.js').catch(function(){}); });
+}
+</script>
+</body>
+</html>
+<script async src="/.netlify/scripts/hud?variant=public" data-nf-variant="public" data-netlify-site-id="d278c69d-631f-4dc7-8b89-0ac4d8d7b75c" data-app-host="app.netlify.com" data-account-tier="free"></script>

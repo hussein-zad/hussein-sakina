@@ -1,0 +1,16 @@
+{
+  "name": "سَكِينَة | SAKINA",
+  "short_name": "سكينة",
+  "description": "منصة الدعم النفسي والتعافي — تعمل بدون إنترنت",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0f3550",
+  "theme_color": "#0f3550",
+  "icons": [
+    {"src": "img/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "img/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"}
+  ]
+}
