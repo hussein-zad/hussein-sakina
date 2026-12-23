@@ -32,7 +32,7 @@ self.addEventListener('install', function (e) {
 self.addEventListener('activate', function (e) {
   e.waitUntil((async function () {
     const ks = await caches.keys();
-    await Promise.all(ks.filter(function (k) { return k !== VERSION; }).map(function (k) { return caches.delete(k); }));
+    await Promise.all(ks.filter(function (k) { return k.indexOf('sakina-') === 0 && k !== VERSION; }).map(function (k) { return caches.delete(k); }));
     await self.clients.claim();
   })());
 });
